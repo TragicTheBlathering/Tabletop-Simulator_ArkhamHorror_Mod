@@ -1,2 +1,10 @@
 gitPush.bat
 *.bak
+
+# TTS Tools (VS Code): built scripts and copies from the game.
+# The source is .tts/objects/*.lua and *.xml, so those are kept.
+.tts/bundled/
+.tts/library/
+.tts/output/
+.tts/objects/*.data.json
+.tts/objects/*.state.txt
